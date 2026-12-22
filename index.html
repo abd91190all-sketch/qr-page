@@ -54,7 +54,7 @@
   <div class="box">
     <h2>أدخل رمز التحقق</h2>
     <label for="codeInput">الرمز</label>
-    <input id="codeInput" type="text" placeholder="مثال: 154" />
+    <input id="codeInput" type="text" />
     <button type="button" onclick="verifyCode()">تحقق</button>
     <div id="errorMsg" class="msg"></div>
 
@@ -77,7 +77,7 @@
         result.style.display = "block";
       } else {
         result.style.display = "none";
-        errorMsg.textContent = "الرمز غير صحيح. جرّب 154.";
+        errorMsg.textContent = "الرمز غير صحيح.";
       }
     }
   </script>
