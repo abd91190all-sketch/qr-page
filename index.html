@@ -12,27 +12,34 @@
       min-height: 100vh;
       padding: 20px;
       display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
+      justify-content: center;
       align-items: center;
       background-color: #06221c;
-      background-image: url("1000818692.jpg");
-      background-size: contain;
-      background-position: center top;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
+      position: relative;
+      overflow-x: hidden;
+    }
+    .bg-img {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: contain;
+      object-position: center;
+      z-index: 0;
+      pointer-events: none;
     }
     .box {
+      position: relative;
+      z-index: 1;
       width: 100%;
       max-width: 440px;
-      margin-top: 28vh;
-      background: rgba(255, 255, 255, 0.94);
-      padding: 20px 22px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 22px;
       border-radius: 12px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
     }
-    h2 { margin-top: 0; font-size: 19px; color: #0f172a; }
-    label { display: block; margin-top: 10px; font-weight: bold; color: #0f172a; }
+    h2 { margin-top: 0; font-size: 20px; color: #0f172a; }
+    label { display: block; margin-top: 12px; font-weight: bold; color: #0f172a; }
     input, button {
       width: 100%;
       padding: 10px 12px;
@@ -45,22 +52,24 @@
       background: #0f766e;
       color: #fff;
       border: none;
-      margin-top: 14px;
+      margin-top: 16px;
       cursor: pointer;
       font-weight: bold;
     }
     button:hover { background: #115e59; }
-    #result { margin-top: 16px; display: none; }
+    #result { margin-top: 18px; display: none; }
     #result img {
       width: 100%;
       border-radius: 8px;
       margin-top: 12px;
       border: 1px solid #e2e8f0;
     }
-    .msg { color: #b91c1c; margin-top: 10px; font-weight: bold; }
+    .msg { color: #b91c1c; margin-top: 12px; font-weight: bold; }
   </style>
 </head>
 <body>
+  <img class="bg-img" src="./1000818692.jpg" alt="" />
+
   <div class="box">
     <h2>أدخل رمز التحقق</h2>
     <label for="codeInput">الرمز</label>
@@ -73,7 +82,7 @@
       <input id="nameInput" type="text" placeholder="أدخل الاسم" />
       <label for="numInput">الرقم</label>
       <input id="numInput" type="text" placeholder="أدخل الرقم" />
-      <img src="1000818691.jpg" alt="صورة التحقق" />
+      <img src="./1000818691.jpg" alt="صورة التحقق" />
     </div>
   </div>
 
